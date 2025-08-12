@@ -1,5 +1,26 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Custom Component
+
+This project includes a custom `Hello` component located at `src/Hello.js`.
+
+```jsx
+// src/Hello.js
+import React from 'react';
+
+const HelloComponent = () => {
+  return (
+    <div>
+      <h1>Hello, React!</h1>
+    </div>
+  );
+};
+
+export default HelloComponent;
+```
+
+You can import and use this component in your App.js or other components.
+
 ## Available Scripts
 
 In the project directory, you can run:
